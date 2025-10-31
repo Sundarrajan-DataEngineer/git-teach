@@ -1,0 +1,7 @@
+# Function:
+
+def add_fn(a,b):
+	c=a+b
+	return c
+	
+print(add_fn(30,40))
